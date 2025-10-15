@@ -1,0 +1,4 @@
+
+.bg-primary { background-color: #6b46c1; }      /* deep purple */
+.text-primary { color: #6b46c1; }
+.hover\:bg-primary-hover:hover { background-color: #805ad5; }
